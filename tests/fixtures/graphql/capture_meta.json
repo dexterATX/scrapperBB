@@ -1,0 +1,14 @@
+{
+  "_comment": "PR3 fixture placeholder — doc_id is REDACTED, not a live Facebook numeric doc_id. Live captures should match ^[0-9]{10,}$ (see is_live_doc_id_shape in capture.rs).",
+  "doc_id": "REDACTED_DOC_ID",
+  "friendly_name": "MarketplaceSearchQuery",
+  "cursor_json_path": "/data/marketplace_search/feed_units/page_info",
+  "spin_field_paths": [
+    "extensions.__spin_r",
+    "extensions.__spin_t"
+  ],
+  "listing_json_paths": [
+    "data.marketplace_search.feed_units.edges"
+  ],
+  "page_size": 2
+}

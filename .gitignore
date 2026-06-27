@@ -1,0 +1,15 @@
+/target/
+.cursor/
+.env
+.token
+cookies.json
+leads-*.json
+leads-*.csv
+bootstrap-*.json
+replay-proof*.sh
+page2-response.txt
+page2-curl.err
+response_page1.json
+scripts/__pycache__/
+.ralph-review-pr1-4.md
+.claude/

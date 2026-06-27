@@ -1,0 +1,65 @@
+{
+  "data": {
+    "marketplace_search": {
+      "feed_units": {
+        "edges": [
+          {
+            "node": {
+              "listing": {
+                "id": "223344556677889",
+                "marketplace_listing_title": "REDACTED Dewalt Impact Driver",
+                "listing_price": {
+                  "formatted_amount": "$55"
+                },
+                "location": {
+                  "reverse_geocode": {
+                    "city": "Tampa",
+                    "state": "FL"
+                  }
+                },
+                "primary_listing_photo": {
+                  "image": {
+                    "uri": "https://scontent.example/REDACTED_page2_1.jpg"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "node": {
+              "listing": {
+                "id": "334455667788990",
+                "marketplace_listing_title": "REDACTED Dewalt Circular Saw",
+                "listing_price": {
+                  "formatted_amount": "$80"
+                },
+                "location": {
+                  "reverse_geocode": {
+                    "city": "St Petersburg",
+                    "state": "FL"
+                  }
+                },
+                "primary_listing_photo": {
+                  "image": {
+                    "uri": "https://scontent.example/REDACTED_page2_2.jpg"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "page_info": {
+          "has_next_page": true,
+          "end_cursor": "REDACTED_CURSOR_PAGE2"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "__spin_r": "SPIN_R_PAGE2",
+    "__spin_t": "SPIN_T_PAGE2",
+    "__hsi": "HSI_PAGE2",
+    "__rev": "REV_PAGE2",
+    "is_final": false
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>scrapperv1</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>scrapperv1</h1>
+    <p class="tagline">Marketplace bootstrap &amp; harvest</p>
+  </header>
+
+  <section class="status" id="status-panel">
+    <div class="status-grid" id="status-grid">Loading…</div>
+  </section>
+
+  <nav class="tabs">
+    <button type="button" class="tab active" data-tab="run">Run</button>
+    <button type="button" class="tab" data-tab="jobs">Jobs</button>
+    <button type="button" class="tab" data-tab="artifacts">Artifacts</button>
+  </nav>
+
+  <main>
+    <section id="tab-run" class="panel active">
+      <form id="run-form">
+        <label>
+          Mode
+          <select name="kind" id="kind">
+            <option value="full">Full (bootstrap + harvest)</option>
+            <option value="bootstrap_only">Bootstrap only</option>
+            <option value="http_only">HTTP harvest only</option>
+          </select>
+        </label>
+
+        <fieldset id="url-fields">
+          <legend>Search URL (Mode A)</legend>
+          <input type="url" name="search_url" id="search_url" placeholder="https://www.facebook.com/marketplace/largo/search?query=dewalt" />
+        </fieldset>
+
+        <fieldset id="query-fields" class="hidden">
+          <legend>Query + location (Mode B)</legend>
+          <input type="text" name="query" id="query" placeholder="dewalt" />
+          <input type="text" name="location" id="location" placeholder="largo" />
+        </fieldset>
+
+        <label id="artifact-field" class="hidden">
+          Bootstrap artifact path
+          <input type="text" name="artifact" id="artifact" placeholder="bootstrap-largo-dewalt-....json" />
+        </label>
+
+        <label>
+          Max pages (optional)
+          <input type="number" name="max_pages" id="max_pages" min="1" placeholder="e.g. 50" />
+        </label>
+
+        <button type="submit" class="primary">Start job</button>
+      </form>
+
+      <pre class="log" id="live-log" aria-live="polite">Logs appear here when a job runs.</pre>
+    </section>
+
+    <section id="tab-jobs" class="panel">
+      <button type="button" id="refresh-jobs" class="secondary">Refresh</button>
+      <ul id="jobs-list" class="jobs-list"></ul>
+    </section>
+
+    <section id="tab-artifacts" class="panel">
+      <button type="button" id="refresh-artifacts" class="secondary">Refresh</button>
+      <table id="artifacts-table">
+        <thead>
+          <tr><th>File</th><th>Type</th><th>Size</th><th>Modified</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

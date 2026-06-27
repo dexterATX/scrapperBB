@@ -1,0 +1,63 @@
+{
+  "data": {
+    "marketplace_search": {
+      "feed_units": {
+        "edges": [
+          {
+            "node": {
+              "listing": {
+                "id": "112233445566778",
+                "marketplace_listing_title": "REDACTED Dewalt Drill 20V",
+                "listing_price": {
+                  "formatted_amount": "$45"
+                },
+                "location": {
+                  "reverse_geocode": {
+                    "city": "Largo",
+                    "state": "FL"
+                  }
+                },
+                "primary_listing_photo": {
+                  "image": {
+                    "uri": "https://scontent.example/REDACTED_1.jpg"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "node": {
+              "listing": {
+                "id": "998877665544332",
+                "marketplace_listing_title": "REDACTED Dewalt Battery",
+                "listing_price": {
+                  "formatted_amount": "$25"
+                },
+                "location": {
+                  "reverse_geocode": {
+                    "city": "Clearwater",
+                    "state": "FL"
+                  }
+                },
+                "primary_listing_photo": {
+                  "image": {
+                    "uri": "https://scontent.example/REDACTED_2.jpg"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "page_info": {
+          "has_next_page": true,
+          "end_cursor": "REDACTED_CURSOR_PAGE1"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "__spin_r": "REDACTED_SPIN_R",
+    "__spin_t": "REDACTED_SPIN_T",
+    "is_final": false
+  }
+}

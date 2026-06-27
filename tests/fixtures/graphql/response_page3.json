@@ -1,0 +1,68 @@
+{
+  "data": {
+    "marketplace_search": {
+      "feed_units": {
+        "edges": [
+          {
+            "node": {
+              "listing": {
+                "id": "445566778899001",
+                "marketplace_listing_title": "REDACTED Dewalt Tool Set",
+                "listing_price": {
+                  "formatted_amount": "$120",
+                  "strikethrough_price": {
+                    "formatted_amount": "$150"
+                  }
+                },
+                "location": {
+                  "reverse_geocode": {
+                    "city": "Largo",
+                    "state": "FL"
+                  }
+                },
+                "primary_listing_photo": {
+                  "image": {
+                    "uri": "https://scontent.example/REDACTED_page3_1.jpg"
+                  }
+                },
+                "creation_time": "2026-05-28T23:26:19.000Z",
+                "creation_ts": 1780010779000
+              }
+            }
+          },
+          {
+            "node": {
+              "listing": {
+                "id": "556677889900112",
+                "marketplace_listing_title": "REDACTED Dewalt Charger",
+                "listing_price": {
+                  "formatted_amount": "$15"
+                },
+                "location": {
+                  "reverse_geocode": {
+                    "city": "Clearwater",
+                    "state": "FL"
+                  }
+                },
+                "primary_listing_photo": {
+                  "image": {
+                    "uri": "https://scontent.example/REDACTED_page3_2.jpg"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "page_info": {
+          "has_next_page": false,
+          "end_cursor": ""
+        }
+      }
+    }
+  },
+  "extensions": {
+    "__spin_r": "SPIN_R_PAGE3",
+    "__spin_t": "SPIN_T_PAGE3",
+    "is_final": true
+  }
+}

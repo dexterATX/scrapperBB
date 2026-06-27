@@ -1,0 +1,34 @@
+{
+  "bootstrapVersion": 1,
+  "replayContractVersion": "2026-06-spike-v1",
+  "capturedAt": "2026-06-03T23:25:51.083976084+00:00",
+  "searchUrl": "https://www.facebook.com/marketplace/103095296397919/search?query=dewalt",
+  "docId": "REDACTED_DOC_ID",
+  "friendlyName": "MarketplaceSearchQuery",
+  "cursorJsonPath": "/data/marketplace_search/feed_units/page_info",
+  "spinFieldPaths": [
+    "extensions.__spin_r",
+    "extensions.__spin_t"
+  ],
+  "listingJsonPaths": [
+    "data.marketplace_search.feed_units.edges"
+  ],
+  "postTemplateRedacted": {
+    "method": "POST",
+    "url": "https://www.facebook.com/api/graphql",
+    "headers": {
+      "content-type": "application/x-www-form-urlencoded",
+      "x-fb-friendly-name": "REDACTED"
+    },
+    "body": "__a=REDACTED&variables=%7B%22buyLocation%22%3A%7B%22latitude%22%3A0.0%2C%22longitude%22%3A0.0%7D%2C%22commerce_search%22%3Atrue%2C%22query%22%3A%22dewalt%22%7D&__spin_r=REDACTED&server_timestamps=true&__s=REDACTED&lsd=REDACTED&__rev=REDACTED&fb_api_req_friendly_name=MarketplaceSearchQuery&doc_id=REDACTED_DOC_ID&__hsi=REDACTED&__req=REDACTED&fb_dtsg=REDACTED&__spin_t=REDACTED&fb_api_caller_class=RelayModern&__user=REDACTED&__hs=REDACTED&__dyn=REDACTED&__csr=REDACTED"
+  },
+  "sessionBundle": {
+    "fbDtsg": "REDACTED",
+    "lsd": "REDACTED",
+    "cookies": {},
+    "endCursor": "REDACTED_CURSOR_PAGE1",
+    "spinR": "REDACTED_SPIN_R",
+    "spinT": "REDACTED_SPIN_T"
+  },
+  "page1ListingCount": 2
+}

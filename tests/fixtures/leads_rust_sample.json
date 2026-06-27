@@ -1,0 +1,13 @@
+{
+  "query": "gold",
+  "location": "103095296397919",
+  "url": "https://www.facebook.com/marketplace/103095296397919/search?query=gold",
+  "scrapedAt": "2026-06-04T00:00:01.000Z",
+  "count": 4,
+  "listings": [
+    {"id": "102", "title": "C", "price": "$3", "url": "https://www.facebook.com/marketplace/item/102/"},
+    {"id": "103", "title": "D", "price": "$4", "url": "https://www.facebook.com/marketplace/item/103/"},
+    {"id": "104", "title": "E", "price": "$5", "url": "https://www.facebook.com/marketplace/item/104/"},
+    {"id": "105", "title": "F", "price": "$6", "url": "https://www.facebook.com/marketplace/item/105/"}
+  ]
+}
